@@ -1,5 +1,5 @@
 description: >
-  Drop in replacement for the default CircleCi `checkout` step that takes advantage of
+  Drop in replacement for the default CircleCI `checkout` step that takes advantage of
   a shallow clone, skipped LFS resolution, and skipped submodule resolution.
 # Provide a use-case based example for using this orb.
 # Everything in the `usage` section will be displayed in the orb registry.
