@@ -24,7 +24,7 @@
 
 <!--
 	Thank you for contributing to CircleCI Orbs!
-	before submitting your a request, please go through the following
+	before submitting your pull request, please go through the following
 	items and place an x in the [ ] if they have been completed
 -->
 

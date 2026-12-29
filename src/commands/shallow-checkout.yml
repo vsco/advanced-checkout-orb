@@ -1,6 +1,6 @@
 description: >
-  Checkout repository via git shalow clone, no submodules, no LFS resolution.
-  Extends the default CircleCi `checkout` command.
+  Checkout repository via git shallow clone, no submodules, no LFS resolution.
+  Extends the default CircleCI `checkout` command.
 parameters:
   depth:
     description: >
@@ -11,13 +11,13 @@ parameters:
   fetch_depth:
     description: >
       Limit fetch depth to the specified number of commits from the tip of each remote branch history.
-      Ths will deepen or shorten the history to the specified number of commits defined in `depth` above.
+      This will deepen or shorten the history to the specified number of commits defined in `depth` above.
       Tags for the deepened commits are not fetched. See: https://git-scm.com/docs/git-fetch
     type: integer
     default: 10
   path:
     description: >
-      By default, checkout path is ~/project, this can be overrridden.
+      By default, checkout path is ~/project, this can be overridden.
     type: string
     default: ~/project
   fetch_lfs:
